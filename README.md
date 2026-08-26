@@ -8,7 +8,7 @@ From the trading box this file was pulled out of (Tokyo VPS, \~170 pairs subscri
 
 |Metric|Value|
 |-|-|
-|processing latency|~25 µs each call on my pc|
+|processing latency|~25 µs each call on my pc + 80~% less load as 80% of price book updates dont pass the requirements|
 |CPU|\~0.05 lightsail cores|
 |RAM|\~150 MB|
 |Pairs per socket|90 (shard limit)|

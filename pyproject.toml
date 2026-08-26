@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kucoin-fast-stream"
+version = "1.0.0"
+description = "Order-book stream internals from a private trading project: KuCoin's 10 ms increment feed, 500-level shadow book, decision-relevant publish gating."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "nullpointer-hq"}]
+keywords = ["orderbook", "market-data", "websocket", "low-latency", "kucoin"]
+dependencies = ["aiohttp>=3.9"]
+
+[project.optional-dependencies]
+fast = ["orjson>=3.9"]
+
+[project.urls]
+Homepage = "https://github.com/nullpointer-hq/kucoin-fast-stream"
+
+[tool.setuptools]
+py-modules = ["fast_market_stream", "logger", "reference_cache"]
+packages = ["core"]
